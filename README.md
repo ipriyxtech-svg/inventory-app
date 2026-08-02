@@ -1,313 +1,185 @@
-# 🚀 Supply Chain Pro
+<div align="center">
 
-A full-stack **Inventory & Order Management System** built with **Next.js + MongoDB**.
+# 📦 Supply Chain Pro
 
----
+### 🚀 Inventory & Order Management System
 
-## 🔥 Features
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=00F7FF&center=true&vCenter=true&width=900&lines=Inventory+Management+System;Order+Management;Next.js+%7C+MongoDB;JWT+Authentication;Full+Stack+Application"/>
 
-### 👤 Authentication
-- Register / Login system
-- JWT based authentication
-- Role system (Admin / User)
+<br>
 
-### 📦 Products
-- Add products
-- Delete products
-- Quantity tracking
+<img src="https://img.shields.io/github/stars/ipriyxtech-svg/inventory-app?style=for-the-badge"/>
+<img src="https://img.shields.io/github/forks/ipriyxtech-svg/inventory-app?style=for-the-badge"/>
+<img src="https://img.shields.io/github/license/ipriyxtech-svg/inventory-app?style=for-the-badge"/>
+<img src="https://img.shields.io/github/last-commit/ipriyxtech-svg/inventory-app?style=for-the-badge"/>
 
-### 🧾 Orders
-- Create orders
-- Update status (pending → shipped → delivered)
-- Delete orders (Admin only)
+<br><br>
 
-### 🛠 Admin Panel
-- View all users
-- Make user → Admin
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb"/>
+<img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss"/>
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge"/>
 
-### 📊 Analytics
-- Product quantity chart using Recharts
-
-### ⚡ Performance
-- Optimized API calls
-- No unnecessary refresh
-- Instant UI updates
+</div>
 
 ---
 
-## 🧱 Tech Stack
+# 📖 About
 
-- **Frontend:** Next.js 16 (App Router), Tailwind CSS
-- **Backend:** Next.js API Routes
-- **Database:** MongoDB Atlas
-- **Auth:** JWT + bcrypt
-- **Charts:** Recharts
+**Supply Chain Pro** is a modern **Inventory & Order Management System** built with **Next.js, MongoDB, TypeScript, and JWT Authentication**.
+
+The application helps businesses efficiently manage products, inventory, orders, users, and analytics through a responsive dashboard.
 
 ---
 
-## 📁 Folder Structure
-app/
-├── api/
-│ ├── auth/
-│ ├── products/
-│ ├── orders/
-│ └── admin/
-├── dashboard/
-├── login/
-├── register/
-├── admin/
-└── tracking/
+# ✨ Features
 
-lib/
-└── db.ts
-
-models/
-├── User.ts
-├── Product.ts
-└── Order.ts
-
+- 🔐 JWT Authentication
+- 👤 Admin & User Roles
+- 📦 Product Management
+- 🛒 Order Management
+- 📈 Analytics Dashboard
+- 📊 Inventory Tracking
+- ⚡ Fast API Responses
+- 📱 Fully Responsive
+- 🔒 Secure Authentication
+- 🌐 MongoDB Database
 
 ---
 
-## ⚙️ Setup Instructions
+# 🛠 Tech Stack
 
-### 1️⃣ Clone Repo
+<p align="center">
 
-```bash
-git clone https://github.com/your-username/inventory-app.git
-cd inventory-app
-2️⃣ Install Dependencies
-npm install
-3️⃣ Environment Variables
+<img src="https://skillicons.dev/icons?i=nextjs,react,typescript,mongodb,nodejs,tailwind,git,github,vscode"/>
 
-Create .env.local
-
-MONGODB_URI=your_mongodb_uri
-JWT_SECRET=your_secret_key
-4️⃣ Run Project
-npm run dev
-
-👉 Open:
-
-http://localhost:3000
-🔐 Admin Access
-
-👉 Make user admin manually:
-
-MongoDB → users collection:
-
-{
-  "role": "admin"
-}
-🧪 API Endpoints
-Auth
-POST /api/auth/register
-POST /api/auth/login
-Products
-GET /api/products
-POST /api/products
-DELETE /api/products
-Orders
-GET /api/orders
-POST /api/orders
-PUT /api/orders
-DELETE /api/orders
-Admin
-GET /api/admin/users
-PUT /api/admin/users
-💳 Upcoming Features
-Razorpay Integration 💳
-Real-time updates (WebSockets) ⚡
-Tracking UI 📍
-Email verification ✉️
-👨‍💻 Author
-
-Priyanshu Rai
-
-⭐ Support
-
-If you like this project:
-
-👉 Star ⭐ the repo
-👉 Share 🚀
-
+</p>
 
 ---
 
-# 🔥 BONUS (GitHub upload command)
+# 🏗 System Architecture
 
-```bash
-git add .
-git commit -m "Added README"
-git push
-🚀 NEXT (bol bhai)
+```text
+User
+   │
+   ▼
+Next.js Frontend
+   │
+   ▼
+API Routes
+   │
+   ▼
+JWT Authentication
+   │
+   ▼
+MongoDB Database
+   │
+   ▼
+Inventory & Orders
+```
 
-👉 Live deploy (Vercel)
-👉 Domain connect
-👉 Resume project ready
+---
 
-Main tera project job-ready level tak le jaunga 😎
+# 📂 Project Structure
 
-ab batao github pe puri file me se sab uplaod kar sakta hu koi api mangi db ka ya kuch hide karna padega
-
-Bhai bahut important question poocha hai 👌 — yahi difference hota hai beginner vs pro dev me 🔥
-
-👉 Short answer:
-❌ sab kuch upload mat kar
-✅ sensitive cheeze hide karni padti hain
-
-🚨 KYA KABHI UPLOAD NAHI KARNA
-❌ 1. .env.local (MOST IMPORTANT)
-
-Isme hota hai:
-
-MONGODB_URI=...
-JWT_SECRET=...
-
-👉 Agar ye upload kar diya:
-
-koi bhi tera DB access kar lega 😱
-pura data delete bhi kar sakta hai
-✅ SOLUTION (PRO WAY)
-👉 1. .gitignore me add karo
-
-Check kar:
-
-.gitignore
-
-Isme ye hona chahiye:
-
-node_modules
-.env
-.env.local
-.env.*.local
-.next
-
-👉 agar nahi hai → add kar
-
-👉 2. .env.example banao (BEST PRACTICE)
-MONGODB_URI=your_mongodb_uri
-JWT_SECRET=your_secret
-
-👉 ye GitHub pe upload karo
-👉 original .env.local hidden rahega
-
-⚠️ 2. Database data upload nahi hota
-
-👉 MongoDB Atlas alag hai
-👉 GitHub me sirf code jaata hai
-
-✔ safe hai
-
-⚠️ 3. API routes safe hain?
-
-👉 haan, kyuki:
-
-secrets .env me hain
-code public ho sakta hai
-🔐 EXTRA SECURITY (PRO LEVEL)
-👉 JWT secret strong rakho
-JWT_SECRET=ksjdhfksjdhf9834y9834y98
-👉 MongoDB Atlas me:
-Network access → IP restrict karo (optional)
-Database user strong password
-🚀 FINAL CHECKLIST
-Item	Upload?
-app/ folder	✅
-models/	✅
-lib/	✅
-README.md	✅
-.env.local	❌
-node_modules	❌
-.next	❌
-💥 FINAL COMMAND
-git add .
-git commit -m "Initial commit"
-git push origin main
-🔥 PRO TIP (IMPORTANT)
-
-👉 Agar galti se .env upload ho gaya:
-
-git rm --cached .env.local
-🚀 NEXT STEP
-
-Bol bhai:
-
-👉 Vercel pe deploy karna hai?
-👉 Live link banana hai?
-👉 Resume project banana hai?
-
-Main tujhe full production level pe le jaunga 😎
-
-Bhai screenshot dekh ke bol raha hoon 👇
-👉 Tu almost ready hai GitHub push ke liye ✅
-
-Ab main tujhe final safe setup + push steps simple language me batata hoon (no confusion)
-
-✅ STEP 1: CHECK .gitignore
-
-👉 tu already .gitignore file me hai 👍
-Open karke confirm kar isme ye ho:
-
-node_modules
-.next
-.env
-.env.local
-.env.*.local
-
-👉 agar missing ho → add kar de
-
-🔐 STEP 2: .env.local CHECK
-
-👉 dekh:
-
+```text
 inventory-app/
 
-👉 usme .env.local file hogi (hidden)
+├── app/
+├── lib/
+├── models/
+├── public/
+├── types/
+├── package.json
+├── next.config.ts
+└── README.md
+```
 
-❌ isko upload nahi karna
+---
 
-👉 Git automatically ignore karega (agar .gitignore sahi hai)
+# 🚀 Installation
 
-📄 STEP 3: .env.example banao (IMPORTANT)
+```bash
+git clone https://github.com/ipriyxtech-svg/inventory-app.git
 
-👉 root me new file bana:
+cd inventory-app
 
-.env.example
+npm install
 
-👉 isme likh:
+npm run dev
+```
 
+---
+
+# 🔑 Environment Variables
+
+Create `.env.local`
+
+```env
 MONGODB_URI=your_mongodb_uri
-JWT_SECRET=your_secret
-🚀 STEP 4: FINAL PUSH
+JWT_SECRET=your_secret_key
+```
 
-Terminal me:
+---
 
-git add .
-git commit -m "Initial commit - Supply Chain Pro"
-git push origin main
-🔍 STEP 5: GITHUB VERIFY
+# 📊 Modules
 
-GitHub pe jaake check:
+- 👤 Authentication
+- 📦 Products
+- 🛒 Orders
+- 📈 Dashboard
+- 👨‍💼 Admin Panel
+- 📊 Analytics
 
-✅ hona chahiye:
-app/
-models/
-lib/
-README.md
-package.json
-❌ nahi hona chahiye:
-.env.local
-node_modules
-.next
-⚠️ AGAR GALTI SE .env UPLOAD HO GAYA
+---
 
-👉 turant run kar:
+# 📸 Screenshots
 
-git rm --cached .env.local
-git commit -m "Removed env"
-git push
-💥 FINAL VERDICT
+| Dashboard | Products | Orders |
+|-----------|----------|--------|
+| 📷 | 📷 | 📷 |
 
-👉 tera project GitHub ready hai 🔥
-👉 koi API key leak nahi hogi (agar .env ignore h
+---
+
+# 🚀 Future Improvements
+
+- 💳 Payment Gateway
+- 📧 Email Notifications
+- 🔔 Real-time Updates
+- 📍 Order Tracking
+- 📱 Mobile App
+- 📈 AI Sales Analytics
+
+---
+
+# 👨‍💻 Developer
+
+## Priyanshu Rai
+
+💻 Full Stack Developer
+
+🤖 AI / Machine Learning
+
+⛓ Blockchain Developer
+
+☁️ Cloud & DevOps
+
+🌐 Portfolio
+
+https://portfolio-theta-gold-qbsedt4h1o.vercel.app
+
+🐙 GitHub
+
+https://github.com/ipriyxtech-svg
+
+---
+
+<div align="center">
+
+## ⭐ If you found this project useful, give it a Star ⭐
+
+Made with ❤️ by **Priyanshu Rai**
+
+</div>
